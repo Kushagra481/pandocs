@@ -183,14 +183,35 @@ Discussion:
 
 ### 5. Mentioning models
 
-We use the console codenames, so:
+In general text, use the names that newcomers are most likely to know:
 
-- DMG
-- SGB
+- "GBC" (Game Boy Color), not "CGB"
+- "GBA" (Game Boy Advance), not "AGB"
+- "GBA SP" (Game Boy Advance SP), not "AGS"
+
+The other consoles have no short name that is both common and unambiguous, so use their codenames:
+
+- DMG (the original Game Boy)
 - MGB (Game Boy Pocket)
+- SGB (Super Game Boy)
 - SGB2 (Super Game Boy 2)
-- CGB (Game Boy Color)
-- AGB (Game Boy Advance)
+
+Use codenames for all consoles when referring to a specific hardware or boot ROM revision, e.g. "CGB revision E", "DMG0", or "AGB0".
+
+When something applies to several consoles, name the group instead of using one console to stand for all of them:
+
+- "monochrome consoles": DMG, MGB, SGB, and SGB2
+- "color consoles": GBC, GBA, and GBA SP
+
+In particular, only write "DMG" if you mean that specific console.
+
+"GBC Mode" and "Non-GBC Mode" indicate whether the GBC's enhancements are enabled, not which console is being used.
+
+These names are explained to readers in [`src/Console_Names.md`](src/Console_Names.md); please keep the two consistent.
+
+Many pages predate these rules, and are being converted gradually.
+Section titles are link targets, so existing titles (e.g. "CGB Mode only") should only be renamed together with all of the links pointing to them.
+Until then, new register sections should use "CGB Mode" in their title, to match the existing ones.
 
 ### 6. Spacing and hyphenation of some terms
 
